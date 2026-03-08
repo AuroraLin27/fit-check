@@ -1,0 +1,17 @@
+view, button, textarea {
+	box-sizing: border-box;
+}
+button {
+	padding: 0;
+}
+
+.bottom-safe {
+	width: 100%;
+	height: env(safe-area-inset-bottom);
+}
+
+.flex {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

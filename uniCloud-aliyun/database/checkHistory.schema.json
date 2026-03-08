@@ -1,0 +1,59 @@
+// 文档教程: https://uniapp.dcloud.net.cn/uniCloud/schema
+{
+	"bsonType": "object",
+	"required": [],
+	"permission": {
+		"read": "doc.user_id == auth.uid",
+		"create": "auth.uid != null",
+		"update": "auth.uid == doc.user_id",
+		"delete": "auth.uid == doc.user_id"
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"user_id": {
+			"bsonType": "string",
+			"description": "文章作者ID， 参考`uni-id-users` 表",
+			"foreignKey": "uni-id-users._id",
+			"defaultValue": {
+				"$env": "uid"
+			}
+		},
+		"picUrl": {
+			"bsonType": "string",
+			"description": "打卡图片"
+		},
+		"feeling": {
+			"bsonType": "string",
+			"description": "打卡感想"
+		},
+		"fitType": {
+			"bsonType": "array",
+			"description": "健身类型"
+		},
+		"date": {
+			"bsonType": "timestamp",
+			"description": "打卡时间",
+			"forceDefaultValue": {
+				"$env": "now"
+			}
+		},
+		"year": {
+			"bsonType": "int",
+			"description": "年份"
+		},
+		"month": {
+			"bsonType": "int",
+			"description": "月份"
+		},
+		"day": {
+			"bsonType": "int",
+			"description": "日期"
+		},
+		"duration": {
+			"bsonType": "int",
+			"description": "运动时长（分钟）"
+		}
+	}
+}

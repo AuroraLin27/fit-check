@@ -1,0 +1,7 @@
+{
+  "name": "checkingObj",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

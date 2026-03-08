@@ -1,0 +1,118 @@
+
+{
+  "passwordSecret": [
+    {
+      "type": "hmac-sha256",
+      "version": 1
+    }
+  ], 
+  "passwordStrength": "medium", 
+  "tokenSecret": "aurora-fit-token", 
+  "requestAuthSecret": "from-aurora-fit", 
+  "tokenExpiresIn": 7200, 
+  "tokenExpiresThreshold": 3600, 
+  "maxTokenLength": 10, 
+  "passwordErrorLimit": 6, 
+  "passwordErrorRetryTime": 3600, 
+  "autoSetInviteCode": false, 
+  "forceInviteCode": false, 
+  "idCardCertifyLimit": 1, 
+  "realNameCertifyLimit": 5, 
+  "sensitiveInfoEncryptSecret": "", 
+  "frvNeedAlivePhoto": false, 
+  "userRegisterDefaultRole": [], 
+  "app": { 
+    "tokenExpiresIn": 2592000,
+    "tokenExpiresThreshold": 864000,
+    "oauth": {
+      
+      "weixin": {
+        "appid": "wxa0fd813ccac91ad4",
+        "appsecret": "a3e81fba8cdd8a7c2f02665b4550cfb8"
+      },
+      
+      "qq": {
+        "appid": "",
+        "appsecret": ""
+      },
+      "apple": { 
+        "bundleId": ""
+      },
+      "huawei": { 
+        "clientId": "",
+        "clientSecret": ""
+      }
+    }
+  },
+  "web": { 
+    "tokenExpiresIn": 7200,
+    "tokenExpiresThreshold": 3600,
+    "oauth": {
+      "weixin-h5": { 
+        "appid": "wxa0fd813ccac91ad4",
+        "appsecret": "a3e81fba8cdd8a7c2f02665b4550cfb8"
+      },
+      "weixin-web": { 
+        "appid": "wxa0fd813ccac91ad4",
+        "appsecret": "a3e81fba8cdd8a7c2f02665b4550cfb8"
+      }
+    }
+  },
+  "mp-weixin": {
+    "tokenExpiresIn": 259200,
+    "tokenExpiresThreshold": 86400,
+    "oauth": {
+      
+      "weixin": {
+        "appid": "wxa0fd813ccac91ad4",
+        "appsecret": "a3e81fba8cdd8a7c2f02665b4550cfb8"
+      }
+    }
+  },
+  "mp-qq": {
+    "tokenExpiresIn": 259200,
+    "tokenExpiresThreshold": 86400,
+    "oauth": {
+      
+      "qq": {
+        "appid": "",
+        "appsecret": ""
+      }
+    }
+  },
+  "mp-alipay": {
+    "tokenExpiresIn": 259200,
+    "tokenExpiresThreshold": 86400,
+    "oauth": {
+      
+      "alipay": {
+        "appid": "",
+        "privateKey": "", 
+        "keyType": "PKCS8" 
+      }
+    }
+  },
+  "mp-harmony": {
+      "oauth": {
+        "huawei": { 
+          "clientId": "",
+          "clientSecret": ""
+        }
+      }
+  },
+  "service": {
+    "sms": {
+      "name": "", 
+      "codeExpiresIn": 180, 
+      "scene": {
+        "bind-mobile-by-sms": { 
+          "templateId": "", 
+          "codeExpiresIn": 240 
+        }
+      }
+    },
+    "univerify": {
+      "appid": "" 
+    }
+  }
+}
